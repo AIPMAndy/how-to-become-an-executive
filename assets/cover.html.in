@@ -1,0 +1,72 @@
+<div id="top"></div>
+<a class="jump-link" href="#lead"><span data-en="Skip to main content">跳到主要内容</span></a>
+<header id="mast"><div class="bound">
+  <a class="signature" href="#top"><svg aria-hidden="true" class="" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M2 21v-6h6V9h6V3h8v18z" fill="currentColor" stroke="none"/></svg><span data-en="Leadership">晋升路径</span></a>
+  <nav class="desk" aria-label="主导航" data-label-en="Main navigation"><a href="#calc"><span data-en="Assessment">能力自评</span></a><a href="#tasks"><span data-en="50 tasks">50 项任务</span></a><a href="read.html"><span data-en="Guide">阅读指南</span></a><a href="guides/10-roadmap.html"><span data-en="Roadmap">七阶段路线</span></a></nav>
+  <div class="tools-side">
+    <button id="public-link" type="button" class="share" aria-label="复制分享链接" data-label-en="Share · Copy public link"><svg aria-hidden="true" class="" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M12 15V3M7 8l5-5 5 5M5 12H3v9h18v-9h-2"/></svg><span data-en="Share">分享</span></button>
+    <button type="button" id="locale" class="language" lang="en" aria-label="EN · Switch to English">EN</button>
+    <button type="button" class="expand" id="show-menu" aria-controls="quick-menu" aria-expanded="false" aria-label="章节菜单" data-label-en="Section menu"><svg aria-hidden="true" class="" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 8h18M3 16h18"/></svg></button>
+  </div>
+  <nav id="quick-menu" class="sheet-menu" aria-label="章节导航" data-label-en="Sections" hidden><a href="#calc"><span data-en="Assessment">能力自评</span></a><a href="#tasks"><span data-en="50 tasks">50 项任务</span></a><a href="read.html"><span data-en="Guide">阅读指南</span></a><a href="guides/10-roadmap.html"><span data-en="Roadmap">七阶段路线</span></a><a href="#support"><span data-en="Contact Andy">联系 Andy</span></a></nav>
+</div></header>
+<main id="main">
+<section id="lead" tabindex="-1"><div class="bound spread"><div><p class="rubric" data-en="LEADERSHIP  /  07 STAGES">高管成长指南  /  07 个阶段</p><h1><span data-en="What could">下一步，</span><br><span class="tint" data-en="you own next?">你能负责什么？</span></h1><p class="intro" data-en="Choose the stage closest to your role. Use a real project to practise taking on more responsibility.">选出最像你现在的位置，用一个真实项目，练习承担更大的责任。</p><div class="scale" role="group" aria-label="选择责任阶段" data-label-en="Choose a stage"><button type="button" data-choice="focus" data-chapter="00-start" aria-pressed="false" aria-label="01 · 职业定位" data-label-en="01 · Direction">01</button><button type="button" data-choice="expert" data-chapter="02-results" aria-pressed="false" aria-label="02 · 核心骨干" data-label-en="02 · Specialist">02</button><button type="button" data-choice="owner" data-chapter="03-influence" aria-pressed="true" aria-label="03 · 项目负责人" data-label-en="03 · Project lead">03</button><button type="button" data-choice="manager" data-chapter="04-people" aria-pressed="false" aria-label="04 · 团队经理" data-label-en="04 · Manager">04</button><button type="button" data-choice="director" data-chapter="05-business" aria-pressed="false" aria-label="05 · 业务负责人" data-label-en="05 · Director">05</button><button type="button" data-choice="candidate" data-chapter="07-internal" aria-pressed="false" aria-label="06 · 高管候选" data-label-en="06 · Executive candidate">06</button><button type="button" data-choice="start" data-chapter="09-90days" aria-pressed="false" aria-label="07 · 履新与治理" data-label-en="07 · New mandate">07</button></div><div class="assignment" aria-live="polite"><div data-panel hidden><h2 data-en="Direction">职业定位</h2><p data-en="Mark the responsibilities you would take on in three target job descriptions.">找三份目标岗位说明，圈出你愿意承担的责任。</p></div><div data-panel hidden><h2 data-en="Specialist">核心骨干</h2><p data-en="Show one business outcome before and after your work on a project.">用一次项目的前后对照，说明你改变了哪个业务结果。</p></div><div data-panel ><h2 data-en="Project lead">项目负责人</h2><p data-en="Agree on one outcome with two teams and name the person who will sign off.">约两个团队写下同一个交付目标，再定一位验收人。</p></div><div data-panel hidden><h2 data-en="Manager">团队经理</h2><p data-en="Pick a recurring emergency. Write down what you can delegate and when to check in.">选一件每周都要你救火的事，写下授权范围和检查点。</p></div><div data-panel hidden><h2 data-en="Director">业务负责人</h2><p data-en="With a fixed budget, name one project to keep and one to pause.">在预算不变的情况下，写下要保留和暂停的两个项目。</p></div><div data-panel hidden><h2 data-en="Executive candidate">高管候选</h2><p data-en="Agree with your reviewer on a trial mandate and the result that will count.">约评估人对齐试任范围，并定下用什么结果判断你能否胜任。</p></div><div data-panel hidden><h2 data-en="New mandate">履新与治理</h2><p data-en="List one decision you own, one requiring agreement and one to escalate.">把你有权决定、需要会签、需要上报的事各写一条。</p></div></div><div class="links-row"><a class="pill-go" href="#tasks" id="apply-stage"><span data-en="See my tasks">打开本阶段任务</span><svg aria-hidden="true" class="next-arrow" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="under" href="#calc" ><span data-en="Assess my skills">六项能力自评</span></a></div></div><figure class="elevation"><svg class="drawing" aria-hidden="true" viewBox="0 0 550 370" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="paper-grid" width="48" height="24" patternUnits="userSpaceOnUse"><path d="M0 0 48 24M48 0 0 24" stroke="#274156" opacity=".14" stroke-width=".8"/></pattern></defs><rect width="550" height="362" fill="url(#paper-grid)"/><path d="M60 298 391 134 527 201 196 366Z" fill="#c9c8c0" opacity=".6"/><g class="column" transform="translate(327 82)">
+ <path d="M0 0v82l120 60v-82Z" fill="#687985"/>
+ <path d="M120 60v82l47-23V37Z" fill="#22394c"/>
+ <path class="cap" d="M0 0l47-23 120 60-47 23Z" fill="#faf8f1" stroke="#728491"/>
+ <path d="M120 60v82" stroke="#f8f5eb" opacity=".45"/>
+ <text x="132" y="62" style="font:12px Menlo,monospace" fill="#fff" transform="rotate(-24 132 62)">07</text>
+ </g><g class="column" transform="translate(280 116)">
+ <path d="M0 0v71l120 60v-71Z" fill="#687985"/>
+ <path d="M120 60v71l47-23V37Z" fill="#22394c"/>
+ <path class="cap" d="M0 0l47-23 120 60-47 23Z" fill="#faf8f1" stroke="#728491"/>
+ <path d="M120 60v71" stroke="#f8f5eb" opacity=".45"/>
+ <text x="132" y="62" style="font:12px Menlo,monospace" fill="#fff" transform="rotate(-24 132 62)">06</text>
+ </g><g class="column" transform="translate(233 150)">
+ <path d="M0 0v60l120 60v-60Z" fill="#687985"/>
+ <path d="M120 60v60l47-23V37Z" fill="#22394c"/>
+ <path class="cap" d="M0 0l47-23 120 60-47 23Z" fill="#faf8f1" stroke="#728491"/>
+ <path d="M120 60v60" stroke="#f8f5eb" opacity=".45"/>
+ <text x="132" y="62" style="font:12px Menlo,monospace" fill="#fff" transform="rotate(-24 132 62)">05</text>
+ </g><g class="column" transform="translate(186 184)">
+ <path d="M0 0v49l120 60v-49Z" fill="#687985"/>
+ <path d="M120 60v49l47-23V37Z" fill="#22394c"/>
+ <path class="cap" d="M0 0l47-23 120 60-47 23Z" fill="#faf8f1" stroke="#728491"/>
+ <path d="M120 60v49" stroke="#f8f5eb" opacity=".45"/>
+ <text x="132" y="62" style="font:12px Menlo,monospace" fill="#fff" transform="rotate(-24 132 62)">04</text>
+ </g><g class="column" transform="translate(139 218)">
+ <path d="M0 0v38l120 60v-38Z" fill="#687985"/>
+ <path d="M120 60v38l47-23V37Z" fill="#22394c"/>
+ <path class="cap" d="M0 0l47-23 120 60-47 23Z" fill="#faf8f1" stroke="#728491"/>
+ <path d="M120 60v38" stroke="#f8f5eb" opacity=".45"/>
+ <text x="132" y="62" style="font:12px Menlo,monospace" fill="#fff" transform="rotate(-24 132 62)">03</text>
+ </g><g class="column" transform="translate(92 252)">
+ <path d="M0 0v27l120 60v-27Z" fill="#687985"/>
+ <path d="M120 60v27l47-23V37Z" fill="#22394c"/>
+ <path class="cap" d="M0 0l47-23 120 60-47 23Z" fill="#faf8f1" stroke="#728491"/>
+ <path d="M120 60v27" stroke="#f8f5eb" opacity=".45"/>
+ <text x="132" y="62" style="font:12px Menlo,monospace" fill="#fff" transform="rotate(-24 132 62)">02</text>
+ </g><g class="column" transform="translate(45 286)">
+ <path d="M0 0v16l120 60v-16Z" fill="#687985"/>
+ <path d="M120 60v16l47-23V37Z" fill="#22394c"/>
+ <path class="cap" d="M0 0l47-23 120 60-47 23Z" fill="#faf8f1" stroke="#728491"/>
+ <path d="M120 60v16" stroke="#f8f5eb" opacity=".45"/>
+ <text x="132" y="62" style="font:12px Menlo,monospace" fill="#fff" transform="rotate(-24 132 62)">01</text>
+ </g><g id="pin"><ellipse cx="127" cy="304" rx="18" ry="8" fill="#532813" opacity=".25"/><path d="M127 306V222" stroke="#963619" stroke-width="3"/><path d="M127 222l47 13-47 15Z" fill="#e65322"/><circle r="5" cx="127" cy="305" fill="#972e11"/></g></svg><figcaption class="mono">FIG. 01 &nbsp; / &nbsp; SCOPE OF RESPONSIBILITY</figcaption></figure></div></section>
+<aside id="support" aria-label="联系与项目" data-label-en="Author and project"><div class="bound">
+ <div class="address"><a href="https://metaver.vip/services"><span data-en="Ask Andy">咨询 Andy</span></a><span><span data-en="WeChat">微信</span> AIPMAndy</span><button id="copy-handle" type="button"><span data-en="Copy ID">复制微信号</span></button></div>
+ <div class="contacts">
+  <a href="https://x.com/AIPMAndy">X @AIPMAndy</a>
+  <a href="https://metaver.vip/"><span data-en="Personal site">个人官网</span></a><a href="https://www.a6no1.cn/"><span data-en="Company site">公司官网</span></a>
+  <a href="https://github.com/AIPMAndy/how-to-become-an-executive">GitHub</a>
+ </div>
+ <small class="en-hint" id="en-hint" lang="en" hidden>Longer readings, original exercises and downloads are in Chinese.</small>
+</div></aside>
+<dialog id="manual" aria-labelledby="manual-title">
+ <h2 id="manual-title" data-en="Select the text and copy it manually">请选中文字，手动复制</h2>
+ <textarea id="manual-text" readonly aria-labelledby="manual-title"></textarea>
+ <button type="button" id="manual-close"><span data-en="Close">关闭</span></button>
+</dialog>
+<div class="notice-pop" id="copied" role="status" aria-live="polite"></div>
+<a href="#top" class="return-link" id="return-link" aria-label="返回顶部" data-label-en="Back to top" hidden><svg aria-hidden="true" class="" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a>

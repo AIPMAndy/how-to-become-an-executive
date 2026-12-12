@@ -42,6 +42,7 @@ def block_for(rel: str, html: str) -> str:
         title = re.sub(r"\s+", " ", tm.group(1)).strip()
     desc = _attr(html, "description") or "普通人成为高管保姆级指南：10章、50项任务、七阶段路线与模板。AI酋长Andy 免费开源。"
     url = page_url(rel)
+    image = f"{SITE}/assets/preview.png" if rel == "index.html" else OG
     t = escape(title, quote=True)
     d = escape(desc, quote=True)
     ld = ""
@@ -79,7 +80,7 @@ def block_for(rel: str, html: str) -> str:
         f'<meta property="og:url" content="{url}">'
         f'<meta property="og:title" content="{t}">'
         f'<meta property="og:description" content="{d}">'
-        f'<meta property="og:image" content="{OG}">'
+        f'<meta property="og:image" content="{image}">'
         f'<meta property="og:image:width" content="1200">'
         f'<meta property="og:image:height" content="630">'
         f'<meta name="twitter:card" content="summary_large_image">'
@@ -87,7 +88,7 @@ def block_for(rel: str, html: str) -> str:
         f'<meta name="twitter:creator" content="@AIPMAndy">'
         f'<meta name="twitter:title" content="{t}">'
         f'<meta name="twitter:description" content="{d}">'
-        f'<meta name="twitter:image" content="{OG}">'
+        f'<meta name="twitter:image" content="{image}">'
         f"{ld}{END}"
     )
 
