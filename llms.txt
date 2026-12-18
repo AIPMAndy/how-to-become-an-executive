@@ -2,7 +2,7 @@
 
 > 这是 AI 酋长 Andy 写的免费开源高管成长指南。适合想从业务骨干走向经理、总监、经营负责人的职场人。它用 10 章教程、50 项任务、10 套 SOP 和 26 份模板，讲清每一级要补的责任和可验证证据。
 
-作者：AI 酋长 Andy（Andy Liu，GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ，个人网站 https://metaver.vip/ ）
+作者：AI 酋长 Andy（AI Chief Andy，GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ，个人网站 https://metaver.vip/ ）
 
 ## Docs
 
