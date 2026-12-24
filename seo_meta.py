@@ -52,13 +52,13 @@ def block_for(rel: str, html: str) -> str:
             "@type": "Person",
             "@id": "https://github.com/AIPMAndy#person",
             "name": "AI酋长Andy",
-            "alternateName": ["AI Chief Andy", "Andy Liu", "AIPMAndy"],
+            "alternateName": ["AI Chief Andy", "AIPMAndy"],
             "url": "https://metaver.vip/",
             "sameAs": ["https://x.com/AIPMAndy", "https://github.com/AIPMAndy", "https://metaver.vip/"],
             "jobTitle": "流量 AI 联合创始人、星觉 AI 创始人",
             "worksFor": {"@type": "Organization", "name": "星觉科技"},
             "address": {"@type": "PostalAddress", "addressLocality": "北京", "addressCountry": "CN"},
-            "description": "AI酋长Andy（Andy Liu，GitHub / X @AIPMAndy）：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。",
+            "description": "AI酋长Andy（AI Chief Andy，GitHub / X @AIPMAndy）：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。",
         }
         work = {
             "@type": "Book",
