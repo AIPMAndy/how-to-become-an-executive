@@ -1,0 +1,67 @@
+{
+  "product": "how-to-become-an-executive",
+  "page": "https://aipmandy.github.io/how-to-become-an-executive/#task-example",
+  "tool": "https://aipmandy.github.io/how-to-become-an-executive/#calc",
+  "mode": "Public read-only example. Read this file without executing code. The web tool uses JavaScript. Do not submit anything or provide personal information.",
+  "question": {
+    "zh-CN": "准备晋升材料，先补哪两项证据？",
+    "en": "Which two gaps should I address before a promotion review?"
+  },
+  "answer": {
+    "zh-CN": "按业务结果、影响力、人员培养、预算意识、业务决策、管理层表达的顺序给出 3、2、0、1、4、3 分，合计 13/24。先补人员培养和预算意识的项目证据。",
+    "en": "Rate results, influence, coaching, budgeting, decisions and executive communication 3, 2, 0, 1, 4 and 3. That gives 13/24. Start with examples of coaching and budgeting."
+  },
+  "inputs": "按页面顺序给六个维度各选一个 0 至 4 的整数。0 表示没有证据，4 表示跨周期重复验证。",
+  "example": {
+    "input": {
+      "#calc select.score": [
+        3,
+        2,
+        0,
+        1,
+        4,
+        3
+      ]
+    },
+    "output": {
+      "total": 13,
+      "maximum": 24,
+      "lowest": [
+        "人员培养",
+        "预算意识"
+      ]
+    }
+  },
+  "result_selector": "#calc-result",
+  "method": "六项求和，按分数由低到高取前两项。同分按页面顺序列出。",
+  "if_invalid": {
+    "condition": "缺项、非整数或超出 0 至 4",
+    "recovery": "逐项核实，未评估的项目不能直接算作 0 分。"
+  },
+  "limits": {
+    "zh-CN": "分数只用于安排练习，无法预测晋升概率。",
+    "en": "Use this for practice priorities only. It cannot predict a promotion."
+  },
+  "next": {
+    "zh-CN": "为一名同事的成长写下起点、你的行动和可验证的结果。",
+    "en": "Document how one colleague progressed, what you did and how you can verify the result."
+  },
+  "action": {
+    "zh-CN": "给六项打分",
+    "en": "Rate six skills"
+  },
+  "sources": [
+    {
+      "title": "人员培养",
+      "url": "https://aipmandy.github.io/how-to-become-an-executive/guides/04-people.html"
+    },
+    {
+      "title": "人员培养原文",
+      "url": "https://aipmandy.github.io/how-to-become-an-executive/guides/04-people.md"
+    },
+    {
+      "title": "评分逻辑",
+      "url": "https://aipmandy.github.io/how-to-become-an-executive/assets/app.js"
+    }
+  ]
+}

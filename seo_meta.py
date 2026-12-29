@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import re
-from datetime import date
 from html import escape
 from pathlib import Path
 
@@ -97,6 +96,9 @@ def inject_html(path: Path, root: Path) -> None:
     html = path.read_text(encoding="utf-8")
     html = re.sub(re.escape(START) + r".*?" + re.escape(END), "", html, flags=re.S)
     rel = path.relative_to(root).as_posix()
+    if rel != 'index.html' and 'type="application/ld+json"' not in html:
+        from reader_meta import reader_html
+        html = reader_html(html, rel)
     block = block_for(rel, html)
     if re.search(r"<head[^>]*>", html, re.I):
         html = re.sub(r"(<head[^>]*>)", r"\1" + block, html, count=1, flags=re.I)
@@ -111,13 +113,12 @@ def write_sitemap(root: Path) -> None:
         for p in root.rglob("*.html")
         if ".git" not in p.parts
     )
-    today = date.today().isoformat()
     urls = []
     for rel in pages:
         loc = page_url(rel)
         prio = "1.0" if rel == "index.html" else "0.7"
         urls.append(
-            f"  <url><loc>{loc}</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>{prio}</priority></url>"
+            f"  <url><loc>{loc}</loc><changefreq>monthly</changefreq><priority>{prio}</priority></url>"
         )
     xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'

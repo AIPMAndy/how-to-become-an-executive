@@ -4,6 +4,17 @@
 
 作者：AI酋长Andy（AI Chief Andy，GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ，个人网站 https://metaver.vip/ ）
 
+## 准备晋升材料，先补哪两项证据？
+
+按业务结果、影响力、人员培养、预算意识、业务决策、管理层表达的顺序给出 3、2、0、1、4、3 分，合计 13/24。先补人员培养和预算意识的项目证据。 分数只用于安排练习，无法预测晋升概率。
+
+- [任务示例 JSON](https://aipmandy.github.io/how-to-become-an-executive/agent-task.json) 可直接读取，无需登录、提交信息或执行脚本。
+- [页面简答](https://aipmandy.github.io/how-to-become-an-executive/#task-example) 与 [给六项打分](https://aipmandy.github.io/how-to-become-an-executive/#calc)。互动工具需启用 JavaScript。
+- 按页面顺序给六个维度各选一个 0 至 4 的整数。0 表示没有证据，4 表示跨周期重复验证。六项求和，按分数由低到高取前两项。同分按页面顺序列出。
+- 若遇到缺项、非整数或超出 0 至 4，逐项核实，未评估的项目不能直接算作 0 分。
+- 为一名同事的成长写下起点、你的行动和可验证的结果。
+- [人员培养](https://aipmandy.github.io/how-to-become-an-executive/guides/04-people.html) · [人员培养原文](https://aipmandy.github.io/how-to-become-an-executive/guides/04-people.md) · [评分逻辑](https://aipmandy.github.io/how-to-become-an-executive/assets/app.js)
+
 ## Docs
 
 - [README](https://github.com/AIPMAndy/how-to-become-an-executive/blob/main/README.md): 项目说明（中文）
