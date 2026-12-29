@@ -18,14 +18,14 @@
 **147 页 · A5 手机阅读版 · 可点击目录 · 1.03 MB**  
 整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
 
-**作者与服务（广告）**：AI 酋长 Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
+**作者与服务（广告）**：AI酋长Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
 <!-- andy-pdf-edition:end -->
 
-> **TL;DR｜一句话**：这是 AI 酋长 Andy 写的免费开源高管成长指南。适合想从业务骨干走向经理、总监、经营负责人的职场人。它用 10 章教程、50 项任务、10 套 SOP 和 26 份模板，讲清每一级要补的责任和可验证证据。
+> **TL;DR｜一句话**：这是 AI酋长Andy 写的免费开源高管成长指南。适合想从业务骨干走向经理、总监、经营负责人的职场人。它用 10 章教程、50 项任务、10 套 SOP 和 26 份模板，讲清每一级要补的责任和可验证证据。
 >
 > 作者：AI酋长Andy（AI Chief Andy；流量 AI 联合创始人、星觉 AI 创始人；[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
 
-**普通人怎么成为高管？** 这份由 AI 酋长 Andy 写的免费开源指南有 10 章深度教程、50 项可勾选任务、10 套 SOP 和 20 个 FAQ，讲从业务骨干到经理、总监、经营负责人要补哪些责任和证据。
+**普通人怎么成为高管？** 这份由 AI酋长Andy 写的免费开源指南有 10 章深度教程、50 项可勾选任务、10 套 SOP 和 20 个 FAQ，讲从业务骨干到经理、总监、经营负责人要补哪些责任和证据。
 
 
 ---
@@ -252,7 +252,7 @@ flowchart LR
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（AI Chief Andy，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+**AI酋长Andy（AI Chief Andy，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 
 微信 `AIPMAndy`（备注「成为高管」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
